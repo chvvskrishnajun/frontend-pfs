@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- 
+    css - cascading style sheet
+
+    cascading - flowing
+    stylesheet - a docs which contains styles
+
+    it is a style sheet language that describes the presentations of a web page
+    it deals with colors, fonts, layouts, transition, animations, and responsiveness
+
+    how to insert css
+    1) inline css - styles are embedded within the html tag using style attribute
+        <h1 style="color:red;">heading 1</h1>
+
+    2) internal css
+    styles are embedded to the document in head section using style tag
+
+    <style>
+        h2{
+        color:red;
+        }
+    </style>
+
+    3) external css
+    external file can be linked using link tag
+
+    inline has high priority
+    internal and external it depends on how we define
+
+    selector
+    it is used to target the html elements for applying styles
+
+    1) simple selectors
+
+    a) tagname or element selector
+    b) class selector
+    it is denoted by .classname
+    it is used to style multiple element at once
+    we can define multiple class names within the tag
+    c)id selector
+    d) universal selector
+    it is defined with *
+
+    2) combinators
+    3) pseudo class
+    4) pseudo element
+    5) attribute
+
+    box model
+    it contains four components
+    1) content
+    2) padding
+    3) border
+    4) margin
+     -->
+
+    <link rel="stylesheet" href="demo.css">
+    <style>
+        /* h2{ 
+            color:aqua;
+        }
+        div{
+            color:orange;
+        }*/
+        .fe{
+            background:yellow;
+            color: whitesmoke;
+        }
+        .be{
+            background-color: lightseagreen;
+        }
+        .skill{
+            color: black;
+        }
+        #demo{
+            color:green;
+        }
+        span{
+            background: pink;
+        }
+        .id{
+            background: black;
+        }
+        #d{
+            background: violet;
+        }
+        #container{
+            background: lightblue;
+            width:25%;
+            height: 300px;
+            padding:20px;
+            padding:10px 20px 30px 40px;
+            padding:10px 30px 40px;
+            padding:30px 40px;
+            border:5px solid black;
+            border:5px dotted black;
+            border:5px double black;
+            border:5px dashed black;
+            border:5px ridge black;
+            border:5px groove black;
+            border-radius: 50%;
+            border-radius: 10px;
+            margin:20px;
+            margin:10px 20px 30px 40px;
+            margin:10px 20px 30px;
+            margin:10px 40px;
+        }
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="container">container</div>
+    <div id="container">container</div>
+    <span class="id" id="d">Inline</span>
+    <h1 class="fe">Frontend Technologies</h1>
+    <p class="fe">it deals with the ui</p>
+    <div class="fe skill">html</div>
+    <div class="fe skill" id="demo">css</div>
+    <div class="fe skill">js</div>
+
+    <h1 class="be">Backend Technologies</h1>
+    <p>it deals with the logic part</p>
+    <div class="be">Python</div>
+    <div class="be">fastapi</div>
+    <div class="be">sql</div>
+    <!-- <h1 style="color: red;background:green;">heading 1</h1> 
+    <h2>heading 2</h2>
+    <h2>heading 3</h2>
+
+    <div style="color:red">content</div>-->
+</body>
+</html>
