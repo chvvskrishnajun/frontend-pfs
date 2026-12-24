@@ -1,0 +1,105 @@
+<!-- 
+ html forms
+ forms are used to collect data from the user and allowing user to submit data to the server
+ 
+ Ex:registration,login,jon application forms,contact form,search,etc
+ 
+ forms are defined with form tag
+ text fields are defined with input tag
+ label is used to provide the hint about the input tag
+ 
+ attributes
+ 1) type
+ it controls the behaviour of a input tag
+
+ 2) for and id
+ it is used to connect the label with the input
+
+ 3) name
+ it will provide the key and passes the data to the server
+
+ 4) required
+ it specifies a field must contain a value before submitting
+
+ form attributes
+ 1) method
+ method='GET'
+ method='POST'
+
+ Tasks
+ 1) registration form
+ 2) form submitco
+ -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <form action="">
+        <label for="un">Enter username:</label>
+        <input id="un" name="username" type="text" required> <br>
+        <label for="pwd">Enter password:</label>
+        <input id="pwd" name="password" type="password"> <br>
+        <label for="">Enter email:</label>
+        <input type="email"> <br>
+
+        <label for="">Select your slot</label>
+        <input type="datetime-local"><br>
+
+        <label for="">Generate weekly reports</label>
+        <input type="week"><br>
+
+        <label for="">Generate monthly reports</label>
+        <input type="month"><br>
+
+        <label for="">Upload your resume</label>
+        <input type="file"><br>
+
+        <label for="">Search your favourite product</label>
+        <input type="search"><br>
+
+        <label for="">Select your expertise</label>
+        <input type="range"><br>
+
+        <label for="">Upload your linkedin url</label>
+        <input type="url"><br>
+
+        <label for="">Enter quantity</label>
+        <input type="number"><br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <form action="">
+        Select your stack <br>
+        <input type="radio" id="py" name="stack" value="pythonstack">
+        <label for="py">python stack</label><br>
+        <input type="radio" id="j" name="stack" value="javastack">
+        <label for="j">java stack</label><br>
+        <input type="radio" id="mn" name="stack" value="mernstack">
+        <label for="mn">mern stack</label><br>
+
+        Select your skills<br>
+        <input type="checkbox" id="html" name="skills" value="html">
+        <label for="html">HTML</label>
+        <input type="checkbox" id="css" name="skills" value="css">
+        <label for="css">CSS</label>
+        <input type="checkbox" id="js" name="skills" value="js">
+        <label for="js">JS</label><br>
+
+        Select your qualification<br>
+        <select name="qualification" id="">
+            <option value="Btech">BTech</option>
+            <option value="degree">Degree</option>
+            <option value="mtech">MTech</option>
+        </select><br>
+
+        Describe about your experience<br>
+        <textarea name="" id="" rows="20" cols="20"></textarea><br>
+
+        <button type="submit">Submit</button>
+    </form>
+ </body>
+ </html>
